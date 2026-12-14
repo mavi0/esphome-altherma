@@ -1,0 +1,18 @@
+packages:
+  base: !include base.yaml
+
+esp32:
+  board: lolin_c3_mini
+  framework:
+    type: esp-idf
+
+# GPIO16/17 from base.yaml are SPI flash pins on the ESP32-C3.
+# GPIO20/21 are free because the logger uses the built-in USB serial.
+uart:
+  id: uart_bus
+  tx_pin: GPIO21
+  rx_pin: GPIO20
+  baud_rate: 9600
+  data_bits: 8
+  parity: EVEN
+  stop_bits: 1

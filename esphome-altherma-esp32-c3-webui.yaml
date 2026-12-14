@@ -1,0 +1,7 @@
+# ESP32-C3 (LOLIN C3 Mini) with the built-in web UI enabled.
+packages:
+  board: !include esphome-altherma-esp32-c3.yaml
+
+web_server:
+  port: 80
+  version: 3
